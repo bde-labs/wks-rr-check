@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wks-rr-check"
+version = "0.1.0"
+description = "Check one saved WKS line: dotted address, protocol, and ports below 256."
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["dns", "wks", "ipv4", "protocol", "port", "checker", "presentation"]
+dependencies = []
+
+[project.scripts]
+wks-rr-check = "wks_rr_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/wks-rr-check"
+Issues = "https://github.com/bde-labs/wks-rr-check/issues"
+
+[tool.setuptools]
+packages = ["wks_rr_check"]

@@ -1,0 +1,5 @@
+#!/bin/bash
+set -eu
+cd "$(dirname "$0")"
+python3 -B tests/tree_check.py
+python3 -B -m unittest discover -s tests
